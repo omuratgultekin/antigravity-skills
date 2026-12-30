@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Curator"
+  short_description: "Merge learning notes and track outdated knowledge"
+  default_prompt: "Use $knowledge-curator to capture this source, merge reusable ideas into topic notes, and flag duplicate, conflicting, or outdated knowledge."
